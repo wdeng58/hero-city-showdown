@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "second-hero-survives-reload",
+    "kind": "interactive",
+    "goal": "The picked second hero and its skill tree are still shown after a page reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Tank hero card",
+      "Press the Blaster second hero option",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Blaster"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Blaster"
+      }
+    ]
+  }
+}

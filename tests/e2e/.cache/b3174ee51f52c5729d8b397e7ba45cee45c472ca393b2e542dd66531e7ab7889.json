@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T15:17:57.468Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Frostbite Controller Power 66 Speed 60 …\"",
+        "target": {
+          "role": "button",
+          "name": "Frostbite Controller Power 66 Speed 60 Durability 58 Tech 62 Basic Attack Ice Shard Ability 1 Frost Nova 11s Ability 2 Glacier Dash 9s Ultimate Blizzard HP 100 · SPD 205",
+          "testId": "hero-card-frostbite"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "skill-tree-progress-saved.e2e.ts::skill-tree-progress-saved",
+      "targetId": "web",
+      "instructionDigest": "ad0f845050d249cceeebdf0a5775fc9a7eb41f03e9e430b20213eb35fce437ef",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Frostbite hero card; it is now selected (pressed, shows \"Selected\"), and the Skill Tree switched to Frostbite (Level 1, 0/100 XP, Frostbite nodes). Frostbite is now the primary hero, so the second-hero Frostbite option is disabled.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Rime Edge"
+      },
+      {
+        "text": "Basic attacks hit 17% harder."
+      },
+      {
+        "text": "Deep Freeze"
+      },
+      {
+        "text": "Shatter Chain"
+      },
+      {
+        "text": "Glacial Armor"
+      },
+      {
+        "text": "Gain 25 extra max health."
+      },
+      {
+        "text": "Ice Skates"
+      },
+      {
+        "text": "Frost Roll"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Blurred Strikes"
+      },
+      {
+        "text": "Basic attacks hit 15% harder."
+      },
+      {
+        "text": "Afterimage Chain"
+      },
+      {
+        "text": "Velocity Surge"
+      },
+      {
+        "text": "Feather Step"
+      },
+      {
+        "text": "Slipstream"
+      },
+      {
+        "text": "Second Wind"
+      },
+      {
+        "text": "Gain 20 extra max health."
+      }
+    ],
+    "endWaitMs": 11363,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

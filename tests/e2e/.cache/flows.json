@@ -1,0 +1,634 @@
+{
+  "version": 1,
+  "flows": {
+    "boss-fight-phases": {
+      "flowId": "boss-fight-phases",
+      "specDigest": "35ced7522540719a82481692b04efa02a3857ff979599cbb6925b3cfba7d0547",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T16:11:01.525Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "a17f14d41d140d013f26bc81814e551628c6dfe09ec35c63cd2861cb18ff4214.json",
+        "5c2dfa7bdba3d2587738d38dc476e3fcd95d0bc5c768a063faba5c5f3ecf90ac.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "hero-select-and-start"
+      ],
+      "ranWith": [
+        "hero-select-and-start"
+      ],
+      "readOnly": true
+    },
+    "boss-lineup": {
+      "flowId": "boss-lineup",
+      "specDigest": "a396cae9dc9eff395c7207513aefb7c2f304ad2bc1f26f94e2f2a291ff026dcd",
+      "status": "recorded",
+      "recordedAt": "2026-12-19T22:52:13.920Z",
+      "recordedBy": "claude-opus-5-5",
+      "entries": [
+        "d9abebecead29255d4471c2024822d24e459040a95bf0c77a9631348563e28d4.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "break-cage-and-rescue": {
+      "flowId": "break-cage-and-rescue",
+      "specDigest": "abff633977251462ec9bfe1eebc9230df023937a6bd7782e31ddc466cc9868cf",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T15:29:14.229Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "5317ea3793004ca6117f505980e906cf5c58258040efea00c194da383550cb17.json",
+        "1cdec977988744b7d48c290c17673dc536ad6a039b7a5595d193e0a77c08a573.json",
+        "9dc786d359c58ee8760245dfc41e3b1ae4e3d7ad0eb8d7629329df8d4b6b237a.json",
+        "5c69572c084cb19de63bdbb481656f193b75c4b3bde013bfc38938c0be657d6b.json",
+        "0e57b068cc07df841b01579d3ed0af3a4e3bcd2cab55c73e2366b63f642b14e0.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "shade-run",
+        "start-run-and-see-cages"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "same-hero-second-tree",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "readOnly": true
+    },
+    "detailed-characters-and-city": {
+      "flowId": "detailed-characters-and-city",
+      "specDigest": "d9ca2267655fa88b198a8f4b4314af2fae7ea99dc4f23171b3ea922f7e831786",
+      "status": "recorded",
+      "recordedAt": "2026-12-19T22:25:39.052Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "c5ee8457c0bedf2d305b014aeee64754f69224627b2a887ea052b051acb17ab0.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "frostbite-run": {
+      "flowId": "frostbite-run",
+      "specDigest": "954d7cf6bd6017d45481bcbe8c26aa1de38a897809ee0121e0288cf85b0b0d69",
+      "status": "recorded",
+      "recordedAt": "2026-12-19T22:52:13.920Z",
+      "recordedBy": "claude-opus-5-5",
+      "entries": [
+        "fb8f8c3ad434dc12addd5cc7d0d4a36ac2024cab7aae9e9bde5b0b2124fc33db.json",
+        "f91bdd7943ae9da9b8cba0efda0734d7888a00aaccf2b9f3cd6a1e1e63bb0386.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "detailed-characters-and-city",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "detailed-characters-and-city",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "hero-roster": {
+      "flowId": "hero-roster",
+      "specDigest": "2db42ddfc531cb2efc9f249331d7a861fbca178afc925c42fbb89cff2c5aaaba",
+      "status": "record-failed",
+      "recordedAt": "2026-12-20T16:11:01.557Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "760b945af23801855ba3310571576be7a09faaf4cef8aa6981c76b8f566c972d.json"
+      ]
+    },
+    "hero-select-and-3d-city": {
+      "flowId": "hero-select-and-3d-city",
+      "specDigest": "756a28d161077c944b6fc0f301f8bd2796d20c879a7d890078c899641cf48699",
+      "status": "recorded",
+      "recordedAt": "2026-12-19T21:05:05.014Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "22493e2d3453d85ae99505c49092ce628d638264e48e9fa99e34c8915bbc0f42.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "hero-select-and-start"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "hero-select-and-start"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "hero-select-and-start": {
+      "flowId": "hero-select-and-start",
+      "specDigest": "bbd3bd0975d16b2fa1e65b95faeca1aa92af17c5772a31ffbe6c153f903814bf",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T16:11:01.523Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "a42fa7745324ed764fb0ba97e5e1557af3638c8a6931c4be41795170584f0a7b.json",
+        "6a424da58ef483ec1b76a9a2c4278d4a0f626a713ee7b1fdc3b8432b08f541ff.json"
+      ],
+      "noChangeSteps": [
+        1
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "readOnly": true
+    },
+    "hero-select-colors": {
+      "flowId": "hero-select-colors",
+      "specDigest": "5f834ba7deb499036c7b88be5a7aaf75ea4a3a272151fe6a839057e6aa765ba8",
+      "status": "recorded",
+      "recordedAt": "2026-12-19T21:57:56.156Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "5c787f48b45b3cec8da402a3d68056b0c3bb6d2bfd1fcafbcd2014c597d77bef.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "hero-select-and-3d-city",
+        "hero-select-and-start"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "hero-select-and-3d-city",
+        "hero-select-and-start"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "primary-skill-choice-survives-reload": {
+      "flowId": "primary-skill-choice-survives-reload",
+      "specDigest": "650a7c6574632f04caa962a49b8a8afe1caf997cdde6ee77f224a3c603fd5fc6",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T14:03:26.483Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "e39f11b46c49ea0a01080315ae0a3b4ed5d4a03adff2a58daa0d5a00b8171976.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run",
+        "start-run-and-see-cages"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "same-hero-second-tree",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "same-hero-second-tree": {
+      "flowId": "same-hero-second-tree",
+      "specDigest": "10cc9672112e9321f0133608041d0dd08d96e2602eedf59aa63a9f7969b0fad5",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T13:31:32.203Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "b19b1f239451af8d42634031da444e666cdee74d59b46366237127178acb49a5.json",
+        "9318832592299120d460b7dbe36ebf064d8d3f4236f02564885278f1f2f819c8.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "judgedRegression": true
+    },
+    "second-hero-own-tree": {
+      "flowId": "second-hero-own-tree",
+      "specDigest": "c744bb1230cbd9101b95ae8f395f7dfa9a98b844b4bdd7cb00cb608f80f72b80",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T15:17:57.562Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "82f5148100415b55d28258c0c66cc9e5d11c4babb08843851e77be8608ef514b.json",
+        "33438b6d19be4035059511073683b9b3bf79a7cf1c2408984d4762b4f0574752.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "second-hero-skill-tree",
+        "shade-run",
+        "start-run-and-see-cages"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "break-cage-and-rescue",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "same-hero-second-tree",
+        "second-hero-skill-tree",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "second-hero-skill-tree": {
+      "flowId": "second-hero-skill-tree",
+      "specDigest": "6b4429129c20a2a15d05378c764100eec43ed4f65fcb39f1b17ecc45ae65c7ba",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T13:54:57.172Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "cbf0d1b62d2c0f45477a076d9b320b719ff6ef2521952c263205e2829cd59dc1.json",
+        "792fb4dd83e1b8971dcbefe38385d71efd5eec240d6cf0d28a7b727100266dd3.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "shade-run",
+        "start-run-and-see-cages"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "break-cage-and-rescue",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "same-hero-second-tree",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "second-hero-survives-reload": {
+      "flowId": "second-hero-survives-reload",
+      "specDigest": "cc860a4dcb976fe3aa1dd45ecc6e62de333f14b3a80a570c5c257efefcb917bd",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T15:17:57.563Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "dfd63427124c9659acbb19aea37e2f90058ea10296a04ff27f51ad268c1eecb3.json",
+        "3008b48837ef54c8fa3c614eafdc586f4af3642838a552755ef3c417f61aa11e.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "second-hero-own-tree",
+        "second-hero-skill-tree",
+        "shade-run",
+        "start-run-and-see-cages"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "break-cage-and-rescue",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "same-hero-second-tree",
+        "second-hero-own-tree",
+        "second-hero-skill-tree",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "shade-run": {
+      "flowId": "shade-run",
+      "specDigest": "5baabbf744c5dd11cfa1d4d109aaa73dc655f587880152a8355b10e872aef620",
+      "status": "recorded",
+      "recordedAt": "2026-12-19T22:52:13.920Z",
+      "recordedBy": "claude-opus-5-5",
+      "entries": [
+        "40e7b6a8877dc4c7a632faaf6141a9c0fed46ab5a2d8a0289c73cac564207fd2.json",
+        "af40d1248c7db796393dbd767e089c2d2ac733bf004751ef3af99d68ac2a10fa.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "skill-tree-and-save": {
+      "flowId": "skill-tree-and-save",
+      "specDigest": "1938c8d3b1cf2d904419d3e041d5a733efa9926734bc8fd2eee7e94c5e4aa088",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T14:25:02.668Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "42d52fa5ab3eed735663ee066d2247bb8284daddb26db7a71ed5145f56640986.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ]
+    },
+    "skill-tree-progress-saved": {
+      "flowId": "skill-tree-progress-saved",
+      "specDigest": "07d0db9c5336a83eedb86d8b8137584aec5765bf5c3d5fb613d6fdd159b72998",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T15:17:57.563Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "b3174ee51f52c5729d8b397e7ba45cee45c472ca393b2e542dd66531e7ab7889.json",
+        "87b7a4bc44d598472b9a9b221fc56177ecde45543c03725e80d22afa268ea5a4.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "second-hero-own-tree",
+        "second-hero-skill-tree",
+        "second-hero-survives-reload",
+        "shade-run",
+        "start-run-and-see-cages"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "break-cage-and-rescue",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "primary-skill-choice-survives-reload",
+        "same-hero-second-tree",
+        "second-hero-own-tree",
+        "second-hero-skill-tree",
+        "second-hero-survives-reload",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses",
+        "start-run-and-see-cages"
+      ],
+      "passedTree": "de03923c2bddbe8b2990e0322463aa27a9f8ac91",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "start-run-and-reach-bosses": {
+      "flowId": "start-run-and-reach-bosses",
+      "specDigest": "639305a0e78c5966ff71348563ca1ab28da67111368a31cc8f69eb34864aa783",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T14:42:04.826Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "9fb8f0d9768332031113e9e565e2f16784f7dddde28346abd7113ae65386763c.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run",
+        "skill-tree-and-save"
+      ]
+    },
+    "start-run-and-see-cages": {
+      "flowId": "start-run-and-see-cages",
+      "specDigest": "8241cccd2baaf2ae9a0cedbd5558b2db888952d32314230367367279cc90539b",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T16:11:01.530Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "5a4a5528e982320d1b48946424b01d3ef1b2e6f4a9876b21ca60a27248ee245a.json"
+      ],
+      "ranAfter": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run"
+      ],
+      "ranWith": [
+        "boss-fight-phases",
+        "boss-lineup",
+        "detailed-characters-and-city",
+        "frostbite-run",
+        "hero-select-and-3d-city",
+        "hero-select-and-start",
+        "hero-select-colors",
+        "shade-run",
+        "skill-tree-and-save",
+        "start-run-and-reach-bosses"
+      ],
+      "readOnly": true
+    },
+    "start-run-arena": {
+      "flowId": "start-run-arena",
+      "specDigest": "d39c7d824ac6bc28baa95ffdcaf2dd4a6db43f5e1e0e7e436af5c415c833d66e",
+      "status": "recorded",
+      "recordedAt": "2026-12-20T15:57:14.808Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "f1cdead6c19c0cb0b0e4cc577899fc29a97e26985299cb039dbaf97ed5858895.json"
+      ],
+      "ranAfter": [],
+      "ranWith": []
+    }
+  }
+}

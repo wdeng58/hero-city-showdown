@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "shade-run",
+    "kind": "interactive",
+    "goal": "Pick Shade and start a run",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Select the Shade hero card",
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Vanish"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Night Fall"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Start Run"
+      }
+    ]
+  }
+}

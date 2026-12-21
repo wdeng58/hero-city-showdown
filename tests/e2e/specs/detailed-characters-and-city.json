@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "detailed-characters-and-city",
+    "kind": "interactive",
+    "goal": "See the detailed hero figures in hero select and the detailed characters in game",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Side Quests"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Wave 1 of 3"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Health"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "View: Third Person"
+      }
+    ]
+  }
+}

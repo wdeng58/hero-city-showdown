@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-run-and-see-cages",
+    "kind": "interactive",
+    "goal": "Start a run and see the rescue quest with civilians held in cages",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Side Quests"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Rescue the civilians"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Caged"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Wave 1 of 3"
+      }
+    ]
+  }
+}

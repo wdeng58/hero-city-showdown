@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T02:51:59.126Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Tank Vanguard Power 78 Speed 38 Durabil…\"",
+        "target": {
+          "role": "button",
+          "name": "Tank Vanguard Power 78 Speed 38 Durability 97 Tech 42 Basic Attack Shock Gauntlet Ability 1 Bulwark Stance 12s Ability 2 Ground Slam 18s Ultimate Fortress Protocol HP 160 · SPD 170",
+          "testId": "hero-card-tank"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "second-hero-skill-tree.e2e.ts::second-hero-skill-tree",
+      "targetId": "web",
+      "instructionDigest": "39e315b20b81def47f6da7186d3a06cf78ce9e85ad73c4ce6b1b5f054e375646",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-opus-5-5"
+    },
+    "summary": "Tank card selected; Skill Tree shows Tank. The Second Hero picker switched itself to Speedster, and the Second Hero Skill Tree now shows Speedster.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Selected",
+        "testId": "second-hero-speedster",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Tank",
+        "testId": "second-hero-tank"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster",
+        "testId": "second-hero-speedster"
+      },
+      {
+        "role": "button",
+        "name": "Tank Selected",
+        "testId": "second-hero-tank",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "endWaitMs": 13441,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

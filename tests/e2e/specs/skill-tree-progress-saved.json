@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "skill-tree-progress-saved",
+    "kind": "interactive",
+    "goal": "Skill tree state and saved progress are shown for the picked heroes and survive a reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Frostbite hero card",
+      "Press the Shade second hero option",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Skill points"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Shade"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Skill points"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Shade"
+      }
+    ]
+  }
+}

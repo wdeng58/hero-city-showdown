@@ -1,0 +1,349 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --radius: 0.5rem;
+
+    /* Dark comic-book city palette is primary; :root mirrors dark. */
+    --background: 0.16 0.025 265;
+    --foreground: 0.96 0.008 265;
+    --card: 0.205 0.03 265;
+    --card-foreground: 0.96 0.008 265;
+    --popover: 0.205 0.03 265;
+    --popover-foreground: 0.96 0.008 265;
+
+    --primary: 0.8 0.15 198;
+    --primary-foreground: 0.16 0.025 265;
+
+    --secondary: 0.26 0.03 265;
+    --secondary-foreground: 0.9 0.01 265;
+    --muted: 0.24 0.028 265;
+    --muted-foreground: 0.66 0.02 265;
+
+    --accent: 0.68 0.25 350;
+    --accent-foreground: 0.98 0.005 350;
+
+    --destructive: 0.63 0.24 27;
+    --destructive-foreground: 0.98 0.005 27;
+
+    --success: 0.82 0.22 138;
+    --success-foreground: 0.16 0.025 265;
+    --warning: 0.78 0.17 72;
+    --warning-foreground: 0.16 0.025 72;
+
+    --border: 0.32 0.03 265;
+    --input: 0.32 0.03 265;
+    --ring: 0.8 0.15 198;
+
+    --chart-1: 0.8 0.15 198;
+    --chart-2: 0.68 0.25 350;
+    --chart-3: 0.82 0.22 138;
+    --chart-4: 0.78 0.17 72;
+    --chart-5: 0.63 0.24 27;
+
+    --sidebar: 0.19 0.028 265;
+    --sidebar-foreground: 0.96 0.008 265;
+    --sidebar-primary: 0.8 0.15 198;
+    --sidebar-primary-foreground: 0.16 0.025 265;
+    --sidebar-accent: 0.24 0.028 265;
+    --sidebar-accent-foreground: 0.9 0.01 265;
+    --sidebar-border: 0.32 0.03 265;
+    --sidebar-ring: 0.8 0.15 198;
+
+    /* Hero identity accents (per-character) */
+    --hero-speedster: 0.82 0.22 138;
+    --hero-tank: 0.58 0.23 27;
+    --hero-tank-gold: 0.82 0.16 85;
+    --hero-blaster: 0.78 0.17 72;
+    --hero-tech: 0.8 0.15 198;
+    --hero-frostbite: 0.86 0.1 225;
+    --hero-shade: 0.55 0.2 300;
+
+    --gradient-primary: linear-gradient(
+      120deg,
+      oklch(0.8 0.15 198),
+      oklch(0.68 0.25 350)
+    );
+    --gradient-boss: linear-gradient(
+      90deg,
+      oklch(0.63 0.24 27),
+      oklch(0.78 0.17 72)
+    );
+    --gradient-subtle: linear-gradient(
+      180deg,
+      oklch(0.205 0.03 265 / 0.9),
+      oklch(0.16 0.025 265 / 0.6)
+    );
+
+    /* Game surfaces: arena floor, HUD glass, boss bar track */
+    --arena-floor: 0.185 0.028 268;
+    --arena-grid: 0.3 0.03 268;
+    --hud-panel: 0.205 0.03 265;
+    --boss-track: 0.24 0.03 27;
+    --cooldown-ready: 0.82 0.22 138;
+    --cooldown-charging: 0.78 0.17 72;
+
+    /* 3D city scene atmosphere (three.js reads these via getComputedStyle) */
+    --city-sky: 0.13 0.03 268;
+    --city-fog: 0.17 0.028 268;
+    --city-asphalt: 0.22 0.02 266;
+    --city-sidewalk: 0.34 0.015 264;
+    --city-lane-mark: 0.74 0.02 90;
+    --city-building: 0.24 0.03 266;
+    --city-building-dark: 0.18 0.025 268;
+    --city-window-cyan: 0.82 0.14 198;
+    --city-window-magenta: 0.7 0.22 350;
+    --city-neon-rim: 0.8 0.15 198;
+    --city-boundary: 0.68 0.25 350;
+  }
+
+  .dark {
+    --background: 0.16 0.025 265;
+    --foreground: 0.96 0.008 265;
+    --card: 0.205 0.03 265;
+    --card-foreground: 0.96 0.008 265;
+    --popover: 0.205 0.03 265;
+    --popover-foreground: 0.96 0.008 265;
+
+    --primary: 0.8 0.15 198;
+    --primary-foreground: 0.16 0.025 265;
+
+    --secondary: 0.26 0.03 265;
+    --secondary-foreground: 0.9 0.01 265;
+    --muted: 0.24 0.028 265;
+    --muted-foreground: 0.66 0.02 265;
+
+    --accent: 0.68 0.25 350;
+    --accent-foreground: 0.98 0.005 350;
+
+    --destructive: 0.63 0.24 27;
+    --destructive-foreground: 0.98 0.005 27;
+
+    --success: 0.82 0.22 138;
+    --success-foreground: 0.16 0.025 265;
+    --warning: 0.78 0.17 72;
+    --warning-foreground: 0.16 0.025 72;
+
+    --border: 0.32 0.03 265;
+    --input: 0.32 0.03 265;
+    --ring: 0.8 0.15 198;
+
+    --chart-1: 0.8 0.15 198;
+    --chart-2: 0.68 0.25 350;
+    --chart-3: 0.82 0.22 138;
+    --chart-4: 0.78 0.17 72;
+    --chart-5: 0.63 0.24 27;
+
+    --sidebar: 0.19 0.028 265;
+    --sidebar-foreground: 0.96 0.008 265;
+    --sidebar-primary: 0.8 0.15 198;
+    --sidebar-primary-foreground: 0.16 0.025 265;
+    --sidebar-accent: 0.24 0.028 265;
+    --sidebar-accent-foreground: 0.9 0.01 265;
+    --sidebar-border: 0.32 0.03 265;
+    --sidebar-ring: 0.8 0.15 198;
+
+    --arena-floor: 0.185 0.028 268;
+    --arena-grid: 0.3 0.03 268;
+    --hud-panel: 0.205 0.03 265;
+    --boss-track: 0.24 0.03 27;
+    --cooldown-ready: 0.82 0.22 138;
+    --cooldown-charging: 0.78 0.17 72;
+
+    --city-sky: 0.13 0.03 268;
+    --city-fog: 0.17 0.028 268;
+    --city-asphalt: 0.22 0.02 266;
+    --city-sidewalk: 0.34 0.015 264;
+    --city-lane-mark: 0.74 0.02 90;
+    --city-building: 0.24 0.03 266;
+    --city-building-dark: 0.18 0.025 268;
+    --city-window-cyan: 0.82 0.14 198;
+    --city-window-magenta: 0.7 0.22 350;
+    --city-neon-rim: 0.8 0.15 198;
+    --city-boundary: 0.68 0.25 350;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+  .bg-gradient-boss {
+    background-image: var(--gradient-boss);
+  }
+  .bg-gradient-subtle {
+    background-image: var(--gradient-subtle);
+  }
+
+  /* Comic halftone dot texture for hero / boss panels */
+  .halftone {
+    background-image: radial-gradient(
+      oklch(var(--foreground) / 0.06) 1px,
+      transparent 1.4px
+    );
+    background-size: 14px 14px;
+  }
+
+  /* Hazard stripe banner for unlock condition */
+  .hazard-stripes {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      oklch(var(--warning) / 0.9) 0 12px,
+      oklch(var(--background)) 12px 24px
+    );
+  }
+
+  .text-gradient-primary {
+    background-image: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .clip-corner {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(100% - 18px),
+      calc(100% - 18px) 100%,
+      0 100%
+    );
+  }
+
+  /* Arena floor: slate base with faint street grid + halftone overlay */
+  .arena-floor {
+    background-color: oklch(var(--arena-floor));
+    background-image: radial-gradient(
+        oklch(var(--foreground) / 0.05) 1px,
+        transparent 1.4px
+      ), linear-gradient(oklch(var(--arena-grid) / 0.4) 1px, transparent 1px),
+      linear-gradient(
+        90deg,
+        oklch(var(--arena-grid) / 0.4) 1px,
+        transparent 1px
+      );
+    background-size: 16px 16px, 64px 64px, 64px 64px;
+  }
+
+  /* HUD glass panel for overlays over the arena */
+  .hud-panel {
+    background-color: oklch(var(--hud-panel) / 0.92);
+    backdrop-filter: blur(8px);
+    border: 1px solid oklch(var(--border));
+  }
+
+  /* Segmented health/boss bar track with notched ticks */
+  .bar-segmented {
+    background-image: repeating-linear-gradient(
+      90deg,
+      transparent 0 calc(10% - 2px),
+      oklch(var(--background) / 0.85) calc(10% - 2px) 10%
+    );
+  }
+
+  .clip-tag {
+    clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  }
+
+  /* Full-bleed 3D canvas zone: fills the viewport behind DOM HUD */
+  .scene-root {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background-color: oklch(var(--city-sky));
+  }
+
+  /* HUD overlay layer above the WebGL canvas; pointer-events pass through */
+  .hud-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .hud-overlay > * {
+    pointer-events: auto;
+  }
+
+  /* Comic ink outline for HUD panels over the bright 3D scene */
+  .hud-ink {
+    box-shadow: 0 0 0 1px oklch(var(--border)), 0 14px 34px -18px
+      oklch(0.06 0.02 268 / 0.9);
+  }
+
+  /* Soft vignette so HUD corners read over the lit city */
+  .scene-vignette {
+    background: radial-gradient(
+      120% 90% at 50% 42%,
+      transparent 46%,
+      oklch(var(--city-sky) / 0.55) 100%
+    );
+  }
+
+  /* Hero identity ring used on 3D-target chips and name plates */
+  .ring-hero-speedster {
+    box-shadow: 0 0 0 1.5px oklch(var(--hero-speedster));
+  }
+  .ring-hero-tank {
+    box-shadow: 0 0 0 1.5px oklch(var(--hero-tank));
+  }
+  .ring-hero-blaster {
+    box-shadow: 0 0 0 1.5px oklch(var(--hero-blaster));
+  }
+  .ring-hero-tech {
+    box-shadow: 0 0 0 1.5px oklch(var(--hero-tech));
+  }
+}

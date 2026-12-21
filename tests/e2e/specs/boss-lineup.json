@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "boss-lineup",
+    "kind": "interactive",
+    "goal": "Boss lineup shows new bosses and their minions",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Select the Tank hero card"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Iron Kraken"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Drone Crabs"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Voltage"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Spark Bots"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Chain Lightning"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T22:52:05.318Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Shade Assassin Power 80 Speed 90 Durabi…\"",
+        "target": {
+          "role": "button",
+          "name": "Shade Assassin Power 80 Speed 90 Durability 40 Tech 50 Basic Attack Shadow Dagger Ability 1 Shadow Step 7s Ability 2 Vanish 13s Ultimate Night Fall HP 95 · SPD 235",
+          "testId": "hero-card-shade"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "shade-run.e2e.ts::shade-run",
+      "targetId": "web",
+      "instructionDigest": "e90ca6767236e6d6c7af401be2a2cb42a12121d8f97d09fa23d0a51e68d39b3d",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-opus-5-5"
+    },
+    "summary": "Shade hero card is now selected (pressed, shows Selected); Speedster deselected. Start Run not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster"
+      },
+      {
+        "role": "button",
+        "name": "Shade Assassin Selected Power 80 Speed 90 Durability 40 Tech 50 Basic Attack Shadow Dagger Ability 1 Shadow Step 7s Ability 2 Vanish 13s Ultimate Night Fall HP 95 · SPD 235",
+        "testId": "hero-card-shade",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Selected Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Shade Assassin Power 80 Speed 90 Durability 40 Tech 50 Basic Attack Shadow Dagger Ability 1 Shadow Step 7s Ability 2 Vanish 13s Ultimate Night Fall HP 95 · SPD 235",
+        "testId": "hero-card-shade"
+      }
+    ],
+    "endWaitMs": 12860,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

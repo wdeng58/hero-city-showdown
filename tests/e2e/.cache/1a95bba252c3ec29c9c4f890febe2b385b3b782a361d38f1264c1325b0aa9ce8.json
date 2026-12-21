@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T14:15:19.298Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Ability 1\"",
+        "target": {
+          "role": "button",
+          "name": "Ability 1",
+          "testId": "ability-1-button"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "fight-minion-wave.e2e.ts::fight-minion-wave",
+      "targetId": "web",
+      "instructionDigest": "e7251e478e38778a0e8a39609e72b6031682ebfe7bb20de3aa840973c778bc70",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Ability 1 (Bulwark Stance); it went on cooldown (10.7s / 11%), enemies remaining dropped from 5 to 3, combo rose to 1, and ultimate charge rose to 69%. Attack was not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "9.0s25%"
+      },
+      {
+        "text": "79%",
+        "testId": "ultimate-percent"
+      },
+      {
+        "text": "Enemies remaining 3",
+        "testId": "enemies-remaining"
+      },
+      {
+        "text": "3 / 5"
+      },
+      {
+        "text": "Enemies 3",
+        "testId": "minimap-enemies"
+      },
+      {
+        "role": "listitem",
+        "name": "Stop the bank heist 3 / 5",
+        "testId": "quest-bank-heist"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "56%",
+        "testId": "ultimate-percent"
+      },
+      {
+        "text": "Enemies remaining 5",
+        "testId": "enemies-remaining"
+      },
+      {
+        "text": "1 / 5"
+      },
+      {
+        "text": "Enemies 5",
+        "testId": "minimap-enemies"
+      },
+      {
+        "role": "listitem",
+        "name": "Stop the bank heist 1 / 5",
+        "testId": "quest-bank-heist"
+      }
+    ],
+    "endWaitMs": 12974,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

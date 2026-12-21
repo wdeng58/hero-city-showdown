@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T00:50:20.672Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Start Run\"",
+        "target": {
+          "role": "button",
+          "name": "Start Run",
+          "testId": "start-run"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "dodge-and-switch.e2e.ts::dodge-and-switch",
+      "targetId": "web",
+      "instructionDigest": "56174f6589b2b7ba2499553ff0e2a0186734f4fb4a829862f83941d4b5edaedc",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Start Run; the arena loaded with the Speedster (Health 100/100), Wave 1 of 3, 6 enemies remaining, and side quests/power-ups panels visible.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Health 100 / 100",
+        "testId": "health-text"
+      },
+      {
+        "role": "box",
+        "testId": "health-bar"
+      },
+      {
+        "text": "Ability 1 · Q"
+      },
+      {
+        "text": "Afterimage Dash"
+      },
+      {
+        "text": "Ready100%"
+      },
+      {
+        "text": "Ability 2 · E"
+      },
+      {
+        "text": "Kinetic Slip"
+      },
+      {
+        "text": "19%",
+        "testId": "ultimate-percent"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "New Metropolis · Night Shift"
+      },
+      {
+        "role": "heading",
+        "name": "Hero City Showdown",
+        "testId": "game-title"
+      },
+      {
+        "text": "Pick your hero. Save New Metropolis."
+      },
+      {
+        "role": "heading",
+        "name": "Speedster"
+      },
+      {
+        "text": "Duelist"
+      },
+      {
+        "text": "Selected"
+      },
+      {
+        "text": "Power"
+      },
+      {
+        "text": "Speed"
+      }
+    ],
+    "endWaitMs": 13071,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

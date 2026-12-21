@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "hero-select-and-3d-city",
+    "kind": "interactive",
+    "goal": "Pick a hero and start a run in the 3D city",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Wave 1 of 3"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Health"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Side Quests"
+      }
+    ]
+  }
+}

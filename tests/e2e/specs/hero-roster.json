@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "hero-roster",
+    "kind": "static",
+    "goal": "The hero select screen lists every hero with its name and identity",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      2
+    ],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Speedster"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Tank"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Blaster"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Tech Hero"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Frostbite"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Shade"
+      }
+    ]
+  }
+}

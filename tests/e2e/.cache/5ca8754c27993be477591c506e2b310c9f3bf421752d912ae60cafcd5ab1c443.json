@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T14:15:19.299Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Attack\"",
+        "target": {
+          "role": "button",
+          "name": "Attack",
+          "testId": "attack-button"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "fight-minion-wave.e2e.ts::fight-minion-wave",
+      "targetId": "web",
+      "instructionDigest": "3b59967d2c1dd2b73318b6b88cb01216fc87859c7eaa4fee851798a47a77e337",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Attack button; combo rose to 1 (\"Bonus damage x1\"), a combo timer bar appeared, and ultimate charge reached 100%. Ability 2 was not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "3.3s73%"
+      },
+      {
+        "text": "100%",
+        "testId": "ultimate-percent"
+      },
+      {
+        "text": "Enemies remaining 2",
+        "testId": "enemies-remaining"
+      },
+      {
+        "text": "1 / 3"
+      },
+      {
+        "text": "Enemies 2",
+        "testId": "minimap-enemies"
+      },
+      {
+        "role": "listitem",
+        "name": "Destroy the drones 1 / 3",
+        "testId": "quest-drones"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "7.4s38%"
+      },
+      {
+        "text": "87%",
+        "testId": "ultimate-percent"
+      },
+      {
+        "text": "Enemies remaining 3",
+        "testId": "enemies-remaining"
+      },
+      {
+        "text": "0 / 3"
+      },
+      {
+        "text": "Enemies 3",
+        "testId": "minimap-enemies"
+      },
+      {
+        "role": "listitem",
+        "name": "Destroy the drones 0 / 3",
+        "testId": "quest-drones"
+      }
+    ],
+    "endWaitMs": 13212,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

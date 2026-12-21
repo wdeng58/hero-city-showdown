@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T13:54:10.168Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Tech Hero Support Power 58 Speed 64 Dur…\"",
+        "target": {
+          "role": "button",
+          "name": "Tech Hero Support Power 58 Speed 64 Durability 52 Tech 96 Basic Attack Drone Taser Ability 1 Deploy Turret 15s Ability 2 System Hack 20s Ultimate Grid Override HP 110 · SPD 210",
+          "testId": "hero-card-tech"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "primary-skill-choice-survives-reload.e2e.ts::primary-skill-choice-survives-reload",
+      "targetId": "web",
+      "instructionDigest": "628514f0a8905d3b9cd86dfdb6c1cdef14c4674d5ca0c69f14b8568da6fcae7d",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Tech Hero hero card; it now shows \"Selected\" and the Skill Tree switched to Tech Hero (Offense: Calibrated Rounds, Turret Overclock, Target Lock).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Calibrated Rounds"
+      },
+      {
+        "text": "Basic attacks hit 16% harder."
+      },
+      {
+        "text": "Turret Overclock"
+      },
+      {
+        "text": "Ability cooldowns recharge 22% faster."
+      },
+      {
+        "text": "Target Lock"
+      },
+      {
+        "text": "Nano Weave"
+      },
+      {
+        "text": "Gain 30 extra max health."
+      },
+      {
+        "text": "Servo Boost"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Blurred Strikes"
+      },
+      {
+        "text": "Basic attacks hit 15% harder."
+      },
+      {
+        "text": "Afterimage Chain"
+      },
+      {
+        "text": "Ability cooldowns recharge 20% faster."
+      },
+      {
+        "text": "Velocity Surge"
+      },
+      {
+        "text": "Combo window stretches 30% longer."
+      },
+      {
+        "text": "Feather Step"
+      },
+      {
+        "text": "Move 10% faster."
+      }
+    ],
+    "endWaitMs": 11299,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

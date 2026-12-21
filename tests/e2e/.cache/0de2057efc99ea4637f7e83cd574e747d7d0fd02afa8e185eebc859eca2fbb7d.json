@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T14:15:19.301Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Ability 2\"",
+        "target": {
+          "role": "button",
+          "name": "Ability 2",
+          "testId": "ability-2-button"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "fight-minion-wave.e2e.ts::fight-minion-wave",
+      "targetId": "web",
+      "instructionDigest": "65ca396250f4f395dd0047c463859230705085ac9fc0627f38454189f9912930",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Ability 2 (Ground Slam); it went on cooldown (16.8s / 7%) and Ability 1 became Ready. Wave 1 of 3 still shown.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "15.2s16%"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "1.8s85%"
+      }
+    ],
+    "endWaitMs": 12760,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T13:31:32.101Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Frostbite\" in \"Second Hero\"",
+        "target": {
+          "role": "button",
+          "name": "Frostbite",
+          "testId": "second-hero-frostbite",
+          "within": "Second Hero"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "same-hero-second-tree.e2e.ts::same-hero-second-tree",
+      "targetId": "web",
+      "instructionDigest": "3facc27e5d1fb46d7577f32614bd5c8695c336a4f9a70e784669534734cf6b7c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Frostbite second hero option; it is now selected (pressed, \"Selected\") and the Second Hero Skill Tree shows Frostbite's nodes.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Tank",
+        "testId": "second-hero-tank"
+      },
+      {
+        "role": "button",
+        "name": "Frostbite Selected",
+        "testId": "second-hero-frostbite",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Heavy Fists"
+      },
+      {
+        "text": "Basic attacks hit 20% harder."
+      },
+      {
+        "text": "Momentum Slam"
+      },
+      {
+        "text": "Ability cooldowns recharge 15% faster."
+      },
+      {
+        "text": "Relentless"
+      },
+      {
+        "text": "Combo window stretches 25% longer."
+      },
+      {
+        "text": "Iron Hide"
+      },
+      {
+        "text": "Gain 40 extra max health."
+      }
+    ],
+    "endWaitMs": 11248,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

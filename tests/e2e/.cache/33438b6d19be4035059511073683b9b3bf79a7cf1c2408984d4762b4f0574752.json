@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T15:17:39.103Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Blaster\" in \"Second Hero\"",
+        "target": {
+          "role": "button",
+          "name": "Blaster",
+          "testId": "second-hero-blaster",
+          "within": "Second Hero"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "second-hero-own-tree.e2e.ts::second-hero-own-tree",
+      "targetId": "web",
+      "instructionDigest": "4aef4358474a9e3283f88df10dda72ff66a5073c624d333217ab79d1acc0a662",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Blaster second hero option; it is now selected (\"Blaster Selected\", pressed) while Tank remains Primary, and the Second Hero Skill Tree now shows Blaster nodes (Focused Beam, Overcharge, Solar Chain, Photon Shield, Light Step, Phase Roll).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Focused Beam"
+      },
+      {
+        "text": "Basic attacks hit 18% harder."
+      },
+      {
+        "text": "Overcharge"
+      },
+      {
+        "text": "Ability cooldowns recharge 20% faster."
+      },
+      {
+        "text": "Solar Chain"
+      },
+      {
+        "text": "Combo window stretches 30% longer."
+      },
+      {
+        "text": "Photon Shield"
+      },
+      {
+        "text": "Gain 25 extra max health."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Tank Selected Primary",
+        "testId": "second-hero-tank",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Blaster",
+        "testId": "second-hero-blaster"
+      }
+    ],
+    "endWaitMs": 11492,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

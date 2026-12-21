@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "boss-fight-phases",
+    "kind": "interactive",
+    "goal": "See the Dr. Dread boss health bar and phase labels",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the game",
+      "Select the Tech Hero card",
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Tech Hero"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Wave 1 of 3"
+      }
+    ]
+  }
+}

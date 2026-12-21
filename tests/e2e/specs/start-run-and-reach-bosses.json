@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-run-and-reach-bosses",
+    "kind": "interactive",
+    "goal": "Start a run and confirm the arena run begins",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Wave 1 of 3"
+      }
+    ]
+  }
+}

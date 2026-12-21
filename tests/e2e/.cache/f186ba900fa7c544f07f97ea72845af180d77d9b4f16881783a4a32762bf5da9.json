@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T19:26:39.388Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Start Run\"",
+        "target": {
+          "role": "button",
+          "name": "Start Run",
+          "testId": "start-run"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "arena-combat-and-waves.e2e.ts::arena-combat-and-waves",
+      "targetId": "web",
+      "instructionDigest": "201586d3c584b7583753d10f84395c742f0706039c324a95299527a14d6e0c8a",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Start Run with Blaster selected. The arena loaded: Blaster health 90/90, Wave 1 of 3, Enemies remaining 6, abilities ready, arena canvas and side quests visible.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Blaster"
+      },
+      {
+        "text": "Health 90 / 90",
+        "testId": "health-text"
+      },
+      {
+        "role": "box",
+        "testId": "health-bar"
+      },
+      {
+        "text": "Wave 1 of 3",
+        "testId": "wave-text"
+      },
+      {
+        "text": "Enemies remaining 6",
+        "testId": "enemies-remaining"
+      },
+      {
+        "text": "Solar Flare"
+      },
+      {
+        "text": "Ready100%"
+      },
+      {
+        "text": "Arc Lance"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "New Metropolis · Night Shift"
+      },
+      {
+        "role": "heading",
+        "name": "Hero City Showdown",
+        "testId": "game-title"
+      },
+      {
+        "text": "Pick your hero. Save New Metropolis."
+      },
+      {
+        "role": "heading",
+        "name": "Speedster"
+      },
+      {
+        "text": "Duelist"
+      },
+      {
+        "text": "Power"
+      },
+      {
+        "text": "Speed"
+      },
+      {
+        "text": "Durability"
+      }
+    ],
+    "endWaitMs": 10823,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

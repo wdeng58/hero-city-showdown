@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-run-arena",
+    "kind": "interactive",
+    "goal": "Start a run and confirm the arena renders the hero with the HUD and gameplay running",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2
+    ],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Wave 1 of 3"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Health"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Side Quests"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Speedster"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T16:05:19.418Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Start Run\"",
+        "target": {
+          "role": "button",
+          "name": "Start Run",
+          "testId": "start-run"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "hero-select-and-start.e2e.ts::hero-select-and-start",
+      "targetId": "web",
+      "instructionDigest": "e45d95f56df4106a37bd1b3412fd02fff9255f35237bbb9d5c36e077fee12e77",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Start Run took effect: the game is now in the arena as Tank (Health 160/160, Wave 1 of 3, 3 enemies remaining, side quests and ability buttons visible). The hero-select screen is gone.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Health 160 / 160",
+        "testId": "health-text"
+      },
+      {
+        "role": "box",
+        "testId": "health-bar"
+      },
+      {
+        "text": "Ability 1 · Q"
+      },
+      {
+        "text": "Bulwark Stance"
+      },
+      {
+        "text": "Ready100%"
+      },
+      {
+        "text": "Ability 2 · E"
+      },
+      {
+        "text": "Ground Slam"
+      },
+      {
+        "text": "87%",
+        "testId": "ultimate-percent"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "New Metropolis · Night Shift"
+      },
+      {
+        "role": "heading",
+        "name": "Hero City Showdown",
+        "testId": "game-title"
+      },
+      {
+        "text": "Pick your hero. Save New Metropolis."
+      },
+      {
+        "role": "heading",
+        "name": "Speedster"
+      },
+      {
+        "text": "Duelist"
+      },
+      {
+        "text": "Power"
+      },
+      {
+        "text": "Speed"
+      },
+      {
+        "text": "Durability"
+      }
+    ],
+    "endWaitMs": 11208,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

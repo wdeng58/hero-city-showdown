@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T22:52:13.820Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Tank Vanguard Power 78 Speed 38 Durabil…\"",
+        "target": {
+          "role": "button",
+          "name": "Tank Vanguard Power 78 Speed 38 Durability 97 Tech 42 Basic Attack Shock Gauntlet Ability 1 Bulwark Stance 12s Ability 2 Ground Slam 18s Ultimate Fortress Protocol HP 160 · SPD 170",
+          "testId": "hero-card-tank"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "boss-lineup.e2e.ts::boss-lineup",
+      "targetId": "web",
+      "instructionDigest": "45d3d9566a57692e556abaaae200ad84dfa2fe981cefb4d7e12c81d762886a12",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-opus-5-5"
+    },
+    "summary": "Tank card is now selected (pressed, shows \"Selected\"); Speedster deselected.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster"
+      },
+      {
+        "role": "button",
+        "name": "Tank Vanguard Selected Power 78 Speed 38 Durability 97 Tech 42 Basic Attack Shock Gauntlet Ability 1 Bulwark Stance 12s Ability 2 Ground Slam 18s Ultimate Fortress Protocol HP 160 · SPD 170",
+        "testId": "hero-card-tank",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Selected Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Tank Vanguard Power 78 Speed 38 Durability 97 Tech 42 Basic Attack Shock Gauntlet Ability 1 Bulwark Stance 12s Ability 2 Ground Slam 18s Ultimate Fortress Protocol HP 160 · SPD 170",
+        "testId": "hero-card-tank"
+      }
+    ],
+    "endWaitMs": 13012,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

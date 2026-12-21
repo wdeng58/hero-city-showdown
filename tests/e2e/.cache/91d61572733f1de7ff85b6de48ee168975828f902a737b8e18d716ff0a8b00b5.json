@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T01:31:41.190Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Start Run\"",
+        "target": {
+          "role": "button",
+          "name": "Start Run",
+          "testId": "start-run"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "dodge-button-and-switch.e2e.ts::dodge-button-and-switch",
+      "targetId": "web",
+      "instructionDigest": "78a66f2c603ff865e596944b350ff1ad1c41d146bad5022d0e8c8b605568b295",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "The run is active: the arena shows \"Wave 1 of 3\", \"Enemies remaining 4\", quest progress \"Stop the bank heist 2 / 5\", and the Dodge button is present and Ready. The recorded Start Run tap did take effect (the game is running), so no further action was needed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Health 78 / 100",
+        "testId": "health-text"
+      },
+      {
+        "role": "box",
+        "testId": "health-bar"
+      },
+      {
+        "text": "Ability 1 · Q"
+      },
+      {
+        "text": "Afterimage Dash"
+      },
+      {
+        "text": "Ready100%"
+      },
+      {
+        "text": "Ability 2 · E"
+      },
+      {
+        "text": "Kinetic Slip"
+      },
+      {
+        "text": "100%",
+        "testId": "ultimate-percent"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "New Metropolis · Night Shift"
+      },
+      {
+        "role": "heading",
+        "name": "Hero City Showdown",
+        "testId": "game-title"
+      },
+      {
+        "text": "Pick your hero. Save New Metropolis."
+      },
+      {
+        "role": "heading",
+        "name": "Speedster"
+      },
+      {
+        "text": "Duelist"
+      },
+      {
+        "text": "Selected"
+      },
+      {
+        "text": "Power"
+      },
+      {
+        "text": "Speed"
+      }
+    ],
+    "endWaitMs": 10677,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

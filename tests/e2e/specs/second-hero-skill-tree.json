@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "second-hero-skill-tree",
+    "kind": "interactive",
+    "goal": "Pick Tank as the primary hero, pick Blaster as the second hero, see Blaster's own skill tree, and keep it after a reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Tank hero card",
+      "Press the Blaster second hero option",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Tank"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Blaster"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Skill points"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Blaster"
+      }
+    ]
+  }
+}

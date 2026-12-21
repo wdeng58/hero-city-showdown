@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "hero-select-colors",
+    "kind": "interactive",
+    "goal": "Hero select shows the game title and the four heroes, and starting a run with Tank shows the colored 3D city and HUD",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Wave 1"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Health"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Side Quests"
+      },
+      {
+        "afterStep": 0,
+        "assert": "The 3D city scene renders in distinct colors: colored ground, buildings with lit windows and colored props, not a flat white or gray scene."
+      },
+      {
+        "afterStep": 0,
+        "assert": "The player hero figure is rendered in clearly visible colors rather than white or gray."
+      }
+    ]
+  }
+}

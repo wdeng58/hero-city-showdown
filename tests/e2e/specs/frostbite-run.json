@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "frostbite-run",
+    "kind": "interactive",
+    "goal": "Pick Frostbite in hero select and start a run",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Select the Frostbite hero card",
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Frost Nova"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Blizzard"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Shadow Step"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Speedster"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Start Run"
+      }
+    ]
+  }
+}

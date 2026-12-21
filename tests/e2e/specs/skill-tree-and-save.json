@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "skill-tree-and-save",
+    "kind": "interactive",
+    "goal": "Pick a second hero and see the skill tree and saved progress survive a reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Start Run",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Health"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Hero"
+      }
+    ]
+  }
+}

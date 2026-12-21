@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T19:26:39.389Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap box \"Hero City Showdown arena. Use WASD to m…\"",
+        "target": {
+          "role": "box",
+          "name": "Hero City Showdown arena. Use WASD to move, J to attack, K and L for abilities, Space for ultimate.",
+          "testId": "arena-canvas"
+        }
+      },
+      {
+        "name": "tapAt",
+        "summary": "tap the point (500, 317) on box \"Hero City Showdown arena. Use WASD to m…\"",
+        "point": {
+          "x": 500,
+          "y": 317
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "within": {
+          "target": {
+            "role": "box",
+            "name": "Hero City Showdown arena. Use WASD to move, J to attack, K and L for abilities, Space for ultimate.",
+            "testId": "arena-canvas"
+          },
+          "fx": 0.4844,
+          "fy": 0.315
+        }
+      },
+      {
+        "name": "press",
+        "summary": "press \"j\" on box \"Hero City Showdown arena. Use WASD to m…\"",
+        "target": {
+          "role": "box",
+          "name": "Hero City Showdown arena. Use WASD to move, J to attack, K and L for abilities, Space for ultimate.",
+          "testId": "arena-canvas"
+        },
+        "key": "j"
+      },
+      {
+        "name": "press",
+        "summary": "press \"j\" on box \"Hero City Showdown arena. Use WASD to m…\"",
+        "target": {
+          "role": "box",
+          "name": "Hero City Showdown arena. Use WASD to move, J to attack, K and L for abilities, Space for ultimate.",
+          "testId": "arena-canvas"
+        },
+        "key": "j"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"j\" on the focused field",
+        "key": "j"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"j\" on the focused field",
+        "key": "j"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "arena-combat-and-waves.e2e.ts::arena-combat-and-waves",
+      "targetId": "web",
+      "instructionDigest": "10dfb326e28bab96febb222f460c7fe50e6532b78e1b862d22b8a2aa3a040382",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Focused the arena canvas and used the basic attack (J key / click) repeatedly at the nearest minion. Attacks fired (ultimate charge rose 6%→51%); hero health dropped to 18/90 from minion hits. Enemies remaining still 6, so no minion has died yet.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Health 9 / 90",
+        "testId": "health-text"
+      },
+      {
+        "text": "55%",
+        "testId": "ultimate-percent"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Health 90 / 90",
+        "testId": "health-text"
+      },
+      {
+        "text": "6%",
+        "testId": "ultimate-percent"
+      }
+    ],
+    "endWaitMs": 11935,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

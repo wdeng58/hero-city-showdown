@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "flows": {
+    "boss-fight-phases": {
+      "plan": [
+        "3c1c44feb8570ca9",
+        "5eb1300e33094581",
+        "aa68a0f68267ccd7"
+      ],
+      "last": "passed"
+    },
+    "boss-lineup": {
+      "plan": [
+        "3020913715dbeaec",
+        "31829875a669e97d",
+        "c1890d553fd63769"
+      ],
+      "last": "passed"
+    },
+    "break-cage-and-rescue": {
+      "plan": [
+        "1715ccb796485817",
+        "57efe6d64442d370",
+        "d314756d3729f6c3"
+      ],
+      "last": "failed"
+    },
+    "detailed-characters-and-city": {
+      "plan": [
+        "003513ca2ec341c0",
+        "21b99204364d396b",
+        "5c0944d9d418d684",
+        "68454c27b81f9545",
+        "8a98e7263351bac4",
+        "d0bdd9c5f4cc3e32"
+      ],
+      "last": "passed"
+    },
+    "frostbite-run": {
+      "plan": [
+        "1ef1e2da73cef157",
+        "b0a03592c5c51d16",
+        "f2e602ad7e08d4e0"
+      ],
+      "last": "passed"
+    },
+    "hero-roster": {
+      "plan": [
+        "1502bd2f583ac99b",
+        "448497fe4670ea67",
+        "6c2edd21f9e983a5"
+      ],
+      "last": "failed"
+    },
+    "hero-select-and-3d-city": {
+      "plan": [
+        "131c9abf8624c58a",
+        "98624971d1ee1627",
+        "a15d21272e3da7e2",
+        "cd5972c184254551"
+      ],
+      "last": "passed"
+    },
+    "hero-select-and-start": {
+      "plan": [
+        "1fe432c8c2202bc1",
+        "9065a71da7912986",
+        "cb36ec2bab99a3e5",
+        "d394f732e5605b62"
+      ],
+      "last": "passed"
+    },
+    "hero-select-colors": {
+      "plan": [
+        "03153ec433613da6",
+        "5e3ecc5e109a7e25",
+        "8905204b29c791c1",
+        "93d3269e7b31fd06",
+        "d9572e8b120c3191"
+      ],
+      "last": "passed"
+    },
+    "primary-skill-choice-survives-reload": {
+      "plan": [
+        "8f05a2eca73f3aa8",
+        "c16a42fdaaf9d321"
+      ],
+      "last": "passed"
+    },
+    "same-hero-second-tree": {
+      "plan": [
+        "6c48786d3f3600d8",
+        "8f05a2eca73f3aa8"
+      ],
+      "last": "blocked"
+    },
+    "second-hero-own-tree": {
+      "plan": [
+        "6c48786d3f3600d8",
+        "8f05a2eca73f3aa8"
+      ],
+      "last": "passed"
+    },
+    "second-hero-skill-tree": {
+      "plan": [
+        "6c48786d3f3600d8",
+        "8f05a2eca73f3aa8"
+      ],
+      "last": "passed"
+    },
+    "second-hero-survives-reload": {
+      "plan": [
+        "6c48786d3f3600d8",
+        "8f05a2eca73f3aa8",
+        "c16a42fdaaf9d321"
+      ],
+      "last": "passed"
+    },
+    "shade-run": {
+      "plan": [
+        "1ef1e2da73cef157",
+        "b0a03592c5c51d16",
+        "f2e602ad7e08d4e0"
+      ],
+      "last": "passed"
+    },
+    "skill-tree-and-save": {
+      "plan": [
+        "0ce3536467ebae0e",
+        "395356726e1f0215",
+        "8e1fbd9dfa57a62e",
+        "98cc245cfd99f099",
+        "aee4120d2ea62cc1"
+      ],
+      "last": "failed"
+    },
+    "skill-tree-progress-saved": {
+      "plan": [
+        "8f05a2eca73f3aa8",
+        "c16a42fdaaf9d321"
+      ],
+      "last": "passed"
+    },
+    "start-run-and-reach-bosses": {
+      "plan": [
+        "1395d4243d2dbb14",
+        "481e622173bf285b",
+        "81371899ae58e533",
+        "e42fc3336d1ee2e6"
+      ],
+      "last": "failed"
+    },
+    "start-run-and-see-cages": {
+      "plan": [
+        "150d609d4b3e3039",
+        "8b41b0799e3438a6",
+        "99597a5424ad3fec"
+      ],
+      "last": "passed"
+    },
+    "start-run-arena": {
+      "plan": [
+        "1502bd2f583ac99b",
+        "293abe7fcdffb07b",
+        "448497fe4670ea67",
+        "6c2edd21f9e983a5"
+      ],
+      "last": "failed"
+    }
+  },
+  "order": [
+    "hero-select-and-start",
+    "boss-fight-phases",
+    "hero-select-and-3d-city",
+    "hero-select-colors",
+    "detailed-characters-and-city",
+    "frostbite-run",
+    "shade-run",
+    "boss-lineup",
+    "skill-tree-and-save",
+    "start-run-and-reach-bosses",
+    "start-run-and-see-cages",
+    "same-hero-second-tree",
+    "primary-skill-choice-survives-reload",
+    "break-cage-and-rescue",
+    "second-hero-skill-tree",
+    "second-hero-own-tree",
+    "second-hero-survives-reload",
+    "skill-tree-progress-saved",
+    "start-run-arena",
+    "hero-roster"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "primary-skill-choice-survives-reload",
+    "kind": "interactive",
+    "goal": "Pick a hero, see its skill tree with saved level and skill points, and find the same progress after a reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Tank hero card",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Skill points"
+      }
+    ]
+  }
+}

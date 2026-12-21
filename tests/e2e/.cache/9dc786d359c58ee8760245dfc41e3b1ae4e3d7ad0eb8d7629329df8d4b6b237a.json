@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T15:28:49.457Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Attack\"",
+        "target": {
+          "role": "button",
+          "name": "Attack",
+          "testId": "attack-button"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "break-cage-and-rescue.e2e.ts::break-cage-and-rescue",
+      "targetId": "web",
+      "instructionDigest": "9aafbc0eb6d2819e4988335a758f7c13992871e5a7f176e91553b79d082cb6f2",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Attack button; the combo counter went from \"Combo 0\" to \"Combo 1\" with \"Bonus damage x1\" and a combo timer bar appeared, confirming the attack landed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Combo 1"
+      },
+      {
+        "text": "Bonus damage x1"
+      },
+      {
+        "testId": "combo-timer-bar"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Combo 0"
+      },
+      {
+        "text": "Land hits to build combo"
+      }
+    ],
+    "endWaitMs": 11268,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "break-cage-and-rescue",
+    "kind": "interactive",
+    "goal": "Punch a cage until it breaks and the rescue quest completes",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Tank hero card",
+      "Press Start Run",
+      "Press the Attack button",
+      "Press the Attack button",
+      "Press the Attack button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Start Run"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Wave 1 of 3"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Rescue the civilians"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Caged"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Caged"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Freed"
+      }
+    ]
+  }
+}

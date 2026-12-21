@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T01:54:23.442Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Dodge\"",
+        "target": {
+          "role": "button",
+          "name": "Dodge",
+          "testId": "dodge-button"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "dodge-button-and-switch.e2e.ts::dodge-button-and-switch",
+      "targetId": "web",
+      "instructionDigest": "baede3250118c6442d299010e73a394bd1299e7d3d007295a2029e042dadeddc",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Dodge button; the dodge went on cooldown (status now \"2s\", button disabled) and the hero moved (X 640 → 644), confirming the dodge executed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "1s",
+        "testId": "dodge-status"
+      },
+      {
+        "text": "3D city scene active · Hero X 644 Y 360",
+        "testId": "scene-state"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "3D city scene active · Hero X 640 Y 360",
+        "testId": "scene-state"
+      }
+    ],
+    "endWaitMs": 11327,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

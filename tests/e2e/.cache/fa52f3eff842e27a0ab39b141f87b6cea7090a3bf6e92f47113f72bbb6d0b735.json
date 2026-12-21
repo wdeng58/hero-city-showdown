@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T19:26:39.386Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Blaster Artillery Power 94 Speed 58 Dur…\"",
+        "target": {
+          "role": "button",
+          "name": "Blaster Artillery Power 94 Speed 58 Durability 44 Tech 66 Basic Attack Pulse Bolt Ability 1 Solar Flare 10s Ability 2 Arc Lance 16s Ultimate Orbital Barrage HP 90 · SPD 200",
+          "testId": "hero-card-blaster"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "arena-combat-and-waves.e2e.ts::arena-combat-and-waves",
+      "targetId": "web",
+      "instructionDigest": "bf9fabc7e5bf8b7bd5d26ed7f3111f9a4aa46c0652c2c328c5f196bce5e44977",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Blaster hero card; it is now pressed/selected (shows \"Selected\") and Speedster is deselected. Start Run not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster"
+      },
+      {
+        "role": "button",
+        "name": "Blaster Artillery Selected Power 94 Speed 58 Durability 44 Tech 66 Basic Attack Pulse Bolt Ability 1 Solar Flare 10s Ability 2 Arc Lance 16s Ultimate Orbital Barrage HP 90 · SPD 200",
+        "testId": "hero-card-blaster",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Selected Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Blaster Artillery Power 94 Speed 58 Durability 44 Tech 66 Basic Attack Pulse Bolt Ability 1 Solar Flare 10s Ability 2 Arc Lance 16s Ultimate Orbital Barrage HP 90 · SPD 200",
+        "testId": "hero-card-blaster"
+      }
+    ],
+    "endWaitMs": 11364,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

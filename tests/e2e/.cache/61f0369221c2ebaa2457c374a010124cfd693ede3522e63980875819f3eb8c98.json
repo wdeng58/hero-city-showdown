@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T00:58:13.319Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Start Run\"",
+        "target": {
+          "role": "button",
+          "name": "Start Run",
+          "testId": "start-run"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "dodge-and-switch.e2e.ts::dodge-and-switch",
+      "targetId": "web",
+      "instructionDigest": "9ad751d1dd1b53d854921eb85156508e142e7da60a2c48ee23d0b2fb90adcec0",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "The run is active: the arena shows Wave 1 of 3, enemies remaining 5, health 75/100, and quest progress (drones 1/3), so Start Run took effect even though the button is no longer listed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Health 68 / 100",
+        "testId": "health-text"
+      },
+      {
+        "role": "box",
+        "testId": "health-bar"
+      },
+      {
+        "text": "Ability 1 · Q"
+      },
+      {
+        "text": "Afterimage Dash"
+      },
+      {
+        "text": "Ready100%"
+      },
+      {
+        "text": "Ability 2 · E"
+      },
+      {
+        "text": "Kinetic Slip"
+      },
+      {
+        "text": "100%",
+        "testId": "ultimate-percent"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "New Metropolis · Night Shift"
+      },
+      {
+        "role": "heading",
+        "name": "Hero City Showdown",
+        "testId": "game-title"
+      },
+      {
+        "text": "Pick your hero. Save New Metropolis."
+      },
+      {
+        "role": "heading",
+        "name": "Speedster"
+      },
+      {
+        "text": "Duelist"
+      },
+      {
+        "text": "Selected"
+      },
+      {
+        "text": "Power"
+      },
+      {
+        "text": "Speed"
+      }
+    ],
+    "endWaitMs": 10671,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-20T13:48:14.090Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Tank Vanguard Power 78 Speed 38 Durabil…\"",
+        "target": {
+          "role": "button",
+          "name": "Tank Vanguard Power 78 Speed 38 Durability 97 Tech 42 Basic Attack Shock Gauntlet Ability 1 Bulwark Stance 12s Ability 2 Ground Slam 18s Ultimate Fortress Protocol HP 160 · SPD 170",
+          "testId": "hero-card-tank"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "hero-select-and-start.e2e.ts::hero-select-and-start",
+      "targetId": "web",
+      "instructionDigest": "cfa0d746915f2d0f13a1fbc4ad9623cd51c10962bd7881ceb9ad9e07f4acddbb",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "The game page is open at \"/\" showing the Hero City Showdown title, hero cards, and Start Run button. The Tank card is already selected (pressed, shows \"Selected\"), so the recorded tap did take effect.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Speedster Duelist Power 62 Speed 98 Durability 48 Tech 55 Basic Attack Rapid Jab Ability 1 Afterimage Dash 8s Ability 2 Kinetic Slip 14s Ultimate Overdrive HP 100 · SPD 250",
+        "testId": "hero-card-speedster"
+      },
+      {
+        "role": "button",
+        "name": "Tank Vanguard Selected Power 78 Speed 38 Durability 97 Tech 42 Basic Attack Shock Gauntlet Ability 1 Bulwark Stance 12s Ability 2 Ground Slam 18s Ultimate Fortress Protocol HP 160 · SPD 170",
+        "testId": "hero-card-tank",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Blurred Strikes"
+      },
+      {
+        "text": "Basic attacks hit 15% harder."
+      },
+      {
+        "text": "Afterimage Chain"
+      },
+      {
+        "text": "Ability cooldowns recharge 20% faster."
+      },
+      {
+        "text": "Velocity Surge"
+      },
+      {
+        "text": "Combo window stretches 30% longer."
+      },
+      {
+        "text": "Feather Step"
+      },
+      {
+        "text": "Move 10% faster."
+      }
+    ],
+    "endWaitMs": 10465,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

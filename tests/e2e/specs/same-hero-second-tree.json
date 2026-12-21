@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "same-hero-second-tree",
+    "kind": "interactive",
+    "goal": "Picking the same hero as the second hero still shows a second hero skill tree",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Frostbite hero card",
+      "Press the Frostbite second hero option"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Frostbite"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Frostbite"
+      }
+    ]
+  }
+}

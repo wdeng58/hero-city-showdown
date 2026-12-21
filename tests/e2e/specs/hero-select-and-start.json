@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "hero-select-and-start",
+    "kind": "interactive",
+    "goal": "Pick a hero from the roster and start a run in the arena",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the game",
+      "Select the Tank hero card",
+      "Press Start Run"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Hero City Showdown"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Speedster"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Tech Hero"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Tank"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Wave 1 of 3"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Health"
+      }
+    ]
+  }
+}

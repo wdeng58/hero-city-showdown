@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "second-hero-own-tree",
+    "kind": "interactive",
+    "goal": "Pick Tank as the hero and Blaster as the second hero and see Blaster's own skill tree",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Tank hero card",
+      "Press the Blaster second hero option"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Skill Tree"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Tank"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Second Hero Skill Tree"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Blaster"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Offense"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Defense"
+      }
+    ]
+  }
+}
